@@ -1,0 +1,11 @@
+Duration,Protocol,Packets,Bytes,Connections,Attack
+10,1,120,5000,2,Normal
+30,2,450,18000,8,Attack
+15,1,200,7000,3,Normal
+50,3,800,40000,12,Attack
+12,1,150,6000,2,Normal
+40,2,600,25000,10,Attack
+18,1,220,8500,4,Normal
+60,3,950,50000,15,Attack
+20,1,300,10000,5,Normal
+45,2,700,30000,11,Attack
